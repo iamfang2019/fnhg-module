@@ -3,15 +3,15 @@
  "modules": [
   {
    "id": "huangguo",
-   "name": "黄果短剧",
-   "version": "0.1.0",
+   "name": "fnhg",
+   "version": "0.1.1",
    "adult": true,
    "shortDrama": true,
    "repo": "iamfang2019/fnhg-module",
    "tag": "main",
    "path": "huangguo",
    "sha256": {
-    "manifest.json": "fd2b7c734282d38f304663c607f23ede57377ad3b9d55787c557ba31bd69a6a1",
+    "manifest.json": "d36eaf1039cf6ebf8f792638791710d18f1d6a98eecd239edccfc0f4d19b1d84",
     "main.js": "8229b9a12efb0a014ac99f8204d8912d085e69aee89ae388c01b85aefcd5630f"
    }
   }
