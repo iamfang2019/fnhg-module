@@ -10,7 +10,7 @@ const CATS = [
 function get(path) {
   for (const h of HOSTS) {
     try {
-      const r = host.fetch({ url: "https://" + h + path });
+      const r = host.fetch({ url: "https://" + h + path, timeoutMs: 15000, userAgent: "Mozilla/5.0" });
       const j = typeof r === "string" ? JSON.parse(r)
         : JSON.parse(r.body || r.text || "{}");
       if (j && j.data !== undefined) return j.data;

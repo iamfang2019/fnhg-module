@@ -4,15 +4,15 @@
   {
    "id": "huangguo",
    "name": "fnhg",
-   "version": "0.1.2",
+   "version": "0.1.3",
    "adult": true,
    "shortDrama": true,
    "repo": "iamfang2019/fnhg-module",
    "tag": "main",
    "path": "huangguo",
    "sha256": {
-    "manifest.json": "aaa714d3b8862d3629ee7ff5ed4880c92d64b1c203d9d83b9b470a083a39ee3c",
-    "main.js": "3175e59aaf4f17f230a45692cb024cf1a5d35487ec4627cc6ed36095eeb3cb3a"
+    "manifest.json": "82f74817d9835133a44bb94803de8f26fecaaebbab23e2689b8407fae9753e90",
+    "main.js": "d235aa3bb634f45f688d2a079f0566e50fd812a6ae2bcb6bbb550f3754eca413"
    }
   }
  ]
