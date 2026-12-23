@@ -24,7 +24,7 @@ function items(data) {
   return rows.filter((r) => r && r.id).map((r) => ({
     id: String(r.id),
     title: String(r.title || r.name || ""),
-    poster: String(r.cover || r.poster || ""),
+    cover: String(r.cover || r.poster || ""),
     remarks: String(r.remarks || ""),
     overview: String(r.description || r.desc || ""),
   }));
@@ -49,7 +49,7 @@ function detail(sourceId) {
   }));
   return {
     drama: { id: String(sourceId), title: String(d.title || d.name || ""),
-             poster: String(d.cover || d.poster || "") },
+             cover: String(d.cover || d.poster || "") },
     chapters: eps.length ? eps : [{ id: "1", title: "第1集" }],
   };
 }
